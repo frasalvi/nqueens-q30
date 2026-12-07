@@ -1,0 +1,15 @@
+{
+  "title": "Q(30): the number of solutions of the 30-queens problem",
+  "description": "<p>Q(30) = 337,398,182,595,093,939,472, the number of ways to place 30 non-attacking queens on a 30 x 30 board (OEIS A000170).</p>",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Salvi, Francesco",
+      "affiliation": "Princeton University",
+      "orcid": "0009-0001-6884-6825"
+    }
+  ],
+  "license": "MIT",
+  "version": "1.0",
+  "keywords": ["n-queens", "exact enumeration", "OEIS A000170"]
+}
